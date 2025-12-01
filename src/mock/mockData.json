@@ -1,0 +1,61 @@
+{
+  "posts": [
+    {
+      "id": "post-001",
+      "title": "The Future of Web Development in 2025",
+      "excerpt": "Explore upcoming trends in web dev including AI, WebGPU, server components and more...",
+      "content": "<p>Web development is evolving rapidly and 2025 brings major changes...</p>",
+      "coverImage": "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg",
+      "category": "Technology",
+      "tags": ["Web Development", "AI", "JavaScript"],
+      "publishedAt": "2025-11-30T10:15:00.000Z",
+      "readTime": "6 min read",
+      "author": {
+        "id": "user-001",
+        "name": "John Doe",
+        "profilePic": "https://randomuser.me/api/portraits/men/12.jpg",
+        "bio": "Frontend Engineer • Tech Writer"
+      },
+      "likes": 324,
+      "commentsCount": 12
+    },
+    {
+      "id": "post-002",
+      "title": "How to Improve Mental Health Through Journaling",
+      "excerpt": "Writing your thoughts daily can change your life. Here’s how to begin...",
+      "content": "<p>Journaling is a powerful habit that helps you reflect and grow...</p>",
+      "coverImage": "https://images.pexels.com/photos/3278768/pexels-photo-3278768.jpeg",
+      "category": "Lifestyle",
+      "tags": ["Health", "Productivity"],
+      "publishedAt": "2025-11-29T08:20:00.000Z",
+      "readTime": "4 min read",
+      "author": {
+        "id": "user-002",
+        "name": "Emily Watson",
+        "profilePic": "https://randomuser.me/api/portraits/women/18.jpg",
+        "bio": "Lifestyle Blogger & Content Creator"
+      },
+      "likes": 198,
+      "commentsCount": 5
+    },
+    {
+      "id": "post-003",
+      "title": "Travel Guide: Exploring Bali on a Budget",
+      "excerpt": "Complete travel guide to Bali with food, hotels, beaches & activities...",
+      "content": "<p>Bali is one of the most beautiful destinations for travelers...</p>",
+      "coverImage": "https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg",
+      "category": "Travel",
+      "tags": ["Travel", "Adventure"],
+      "publishedAt": "2025-11-25T14:30:00.000Z",
+      "readTime": "7 min read",
+      "author": {
+        "id": "user-003",
+        "name": "Alex Carter",
+        "profilePic": "https://randomuser.me/api/portraits/men/30.jpg",
+        "bio": "Travel Photographer & Storyteller"
+      },
+      "likes": 502,
+      "commentsCount": 21
+    }
+  ]
+}
